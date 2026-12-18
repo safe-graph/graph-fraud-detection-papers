@@ -26,6 +26,7 @@ To facilitate deep research, we developed a local [RAG-based LLM chatbot](https:
 ## LLM and Transformer Papers
 | Year   | Title  | Venue |  Paper | Code  |
 |-------|--------|--------|--------|-----------|
+| 2026 | **Fraud Decision Lab: A Reproducible Benchmark of AI Decision Models vs XGBoost for Payment-Fraud Ranking** | Zenodo 2026 | [Link](https://doi.org/10.5281/zenodo.24246952) | [Link](https://github.com/SmartMobileHouse/fraud-decision-lab) |
 | 2026 | **TransactionGPT** | KDD 2026 | [Link](https://arxiv.org/pdf/2511.08939) |  Link |
 | 2026 | **SAGE: An LLM-driven Self Reflective Agentic Framework for Fraud Detection** | arXiv 2026 | [Link](https://arxiv.org/pdf/2606.08146) | Link |
 | 2026 | **Plan First, Judge Later, Run Better: A DMAIC-Inspired Agentic System for Industrial Anomaly Detection** | arXiv 2026 | [Link](https://arxiv.org/pdf/2606.04599) | Link |
